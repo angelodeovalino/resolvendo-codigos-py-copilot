@@ -2,6 +2,8 @@
 
 Olá!! Aqui veremos algumas resoluções de códigos em python utilizando o Github Copilot.
 
+Ps: utilizei o Gemini.
+
 ### Atenção ⚠️ 
 
 Não tem acesso ao Github Copilot?! Não tem problema!! 
